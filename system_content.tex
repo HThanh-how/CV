@@ -2,7 +2,7 @@
 \begin{onecolentry}
     \begin{highlights}
         \item System Engineer \& Infrastructure Administrator with deep expertise in Datacenter architecture, High-Availability Virtualization, and Enterprise Network Security
-        \item \textbf{Infrastructure \& Virtualization:} Expert in Server/Storage hardware (Dell/HPE, SAN/NAS), HA Virtualization clusters (VMware vSphere, Proxmox VE), and Microsoft Core (AD DS, DNS/DHCP)
+        \item \textbf{Infrastructure \& Virtualization:} Expert in Server/Storage hardware (Dell/HPE, SAN/NAS), HA Virtualization clusters (VMware vSphere, Proxmox VE), Kubernetes platforms and Microsoft Core (AD DS, DNS/DHCP)
         \item \textbf{Network \& Security:} Advanced planning in Core/Access Routing (VLAN, Subnetting), NGFW, WAF, Zero-Trust Architecture, and rigorous Disaster Recovery implementations
     \end{highlights}
 \end{onecolentry}
@@ -29,12 +29,12 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item \textbf{Container Platform}: Platform owner for a production on-premises \textbf{Kubernetes (RKE2)} estate --- \textbf{140 vCPU / 400+ GB RAM / NVIDIA A100 80GB} across bare-metal nodes, serving \textbf{100+ pods} over 20+ namespaces at 99\% workload health
-        \item \textbf{Platform Security}: Embedded \textbf{Trivy}, \textbf{gitleaks} and \textbf{SonarQube} scanning into CI/CD; hardened workloads with non-root execution, \texttt{seccomp} profiles and NetworkPolicy segmentation; led a security audit across \textasciitilde30 repositories
-        \item \textbf{Observability}: Built centralised \textbf{Zabbix + Grafana} monitoring --- custom templates, low-level discovery, per-host threshold tuning and severity-based Telegram escalation with rendered graphs; removed chronic alert noise that had been masking genuine hardware failure
+        \item \textbf{Container Platform}: Own production on-premises \textbf{Kubernetes (RKE2)} clusters end-to-end --- cluster lifecycle and upgrades, workload and namespace design, scheduling on GPU-enabled bare metal, persistent storage and capacity planning
+        \item \textbf{Platform Security}: Embed \textbf{Trivy}, \textbf{gitleaks} and \textbf{SonarQube} scanning into CI/CD; harden workloads with non-root execution, \texttt{seccomp} profiles and NetworkPolicy segmentation; lead repository-wide security audits and remediation
+        \item \textbf{Observability}: Build centralised \textbf{Zabbix + Grafana} monitoring --- custom templates, low-level discovery, per-host threshold tuning and severity-based escalation with rendered graphs --- and tune out chronic alert noise so real failures surface
         \item \textbf{Edge \& Networking}: Operate the \textbf{Nginx} edge tier --- TLS termination via Cloudflare Tunnel, credentialed CORS, WebSocket upgrade paths and vector-tile delivery for 3D geospatial workloads
-        \item \textbf{Data Infrastructure}: Deployed \textbf{Debezium / Kafka Connect} CDC on PostgreSQL logical replication with WAL-retention safeguards; operate Kafka, Redis, Elasticsearch, MongoDB, PostgreSQL/PostGIS and \textbf{MinIO} object storage
-        \item \textbf{Incident Response}: Root-caused a multi-hour production outage to a global runtime roll-forward override, fixed at source, then introduced startup/readiness probes and resource governance for zero-downtime rolling updates
+        \item \textbf{Data Infrastructure}: Build \textbf{Debezium / Kafka Connect} CDC on PostgreSQL logical replication with WAL-retention safeguards; operate Kafka, Redis, Elasticsearch, MongoDB, PostgreSQL/PostGIS and \textbf{MinIO} object storage
+        \item \textbf{Incident Response}: Root-cause production incidents and fix at source rather than by restart, then introduce startup/readiness probes and resource governance for zero-downtime rolling updates
     \end{highlights}
 \end{onecolentry}
 \vspace{0.2 cm}
@@ -46,11 +46,11 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item \textbf{Virtualization Infrastructure}: Architected and managed highly-available (HA, DRS) VMware/Proxmox clusters across physical servers (Dell/HPE) and tiered SAN/NAS storage arrays
-        \item \textbf{Microsoft Enterprise}: Administered a secure, centralized Windows environment, taking full ownership of Active Directory (AD DS), highly available DNS/DHCP, and Policy Servers (NPS)
-        \item \textbf{Network \& Security}: Designed Core/Access routing architectures and enforced stringent security postures using NGFW, WAF, secure Site-to-Site VPNs, and Layer 7 Load Balancers
-        \item \textbf{Disaster Recovery \& Observability}: Governed Disaster Recovery strategies (Veeam, SRM) ensuring RPO/RTO compliance; centralized observability using LibreNMS and Zabbix
-        \item \textbf{Systems Integration}: Led complete integration lifecycles for complex telecom infrastructure projects, including authoring HLD/LLD design documents and UAT execution
+        \item \textbf{Virtualization Infrastructure}: Architect and manage highly available (HA, DRS) VMware/Proxmox clusters across physical servers (Dell/HPE) and tiered SAN/NAS storage arrays
+        \item \textbf{Microsoft Enterprise}: Administer a secure, centralized Windows environment with full ownership of Active Directory (AD DS), highly available DNS/DHCP, and Policy Servers (NPS)
+        \item \textbf{Network \& Security}: Design Core/Access routing architectures and enforce stringent security postures using NGFW, WAF, secure Site-to-Site VPNs, and Layer 7 Load Balancers
+        \item \textbf{Disaster Recovery \& Observability}: Govern Disaster Recovery strategies (Veeam, SRM) against defined RPO/RTO targets; centralize observability using LibreNMS, Zabbix and Grafana
+        \item \textbf{Systems Integration}: Lead complete integration lifecycles for complex telecom infrastructure projects, including authoring HLD/LLD design documents and UAT execution
     \end{highlights}
 \end{onecolentry}
 \vspace{0.2 cm}
@@ -62,10 +62,10 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item \textbf{On-Premise IDC}: Designed and operated internal on-prem IDC infrastructure utilizing Proxmox VE clustering with comprehensive HA failover mechanisms
-        \item \textbf{Storage \& Databases}: Implemented hot/warm/cold storage tiering strategies using NAS systems; configured complex replication topologies for MySQL/PostgreSQL clusters
-        \item \textbf{Enterprise Networking}: Established secure company-wide routing infrastructure (DrayTek firewalls) and built enterprise VPN solutions (Headscale, Tailscale, WireGuard)
-        \item \textbf{Zero-Trust Security}: Architected internal Zero-Trust security platforms (Cloudflare Secure Tunnels) and integrated Authentik as a centralized IdP (SSO, MFA, RBAC)
+        \item \textbf{On-Premise IDC}: Design and operate internal on-prem IDC infrastructure on Proxmox VE clustering with comprehensive HA failover mechanisms
+        \item \textbf{Storage \& Databases}: Implement hot/warm/cold storage tiering on NAS systems and configure complex replication topologies for MySQL/PostgreSQL clusters
+        \item \textbf{Enterprise Networking}: Establish secure company-wide routing infrastructure (DrayTek firewalls) and build enterprise VPN solutions (Headscale, Tailscale, WireGuard)
+        \item \textbf{Zero-Trust Security}: Architect internal Zero-Trust security platforms (Cloudflare secure tunnels) and integrate Authentik as a centralized IdP (SSO, MFA, RBAC)
     \end{highlights}
 \end{onecolentry}
 \vspace{0.2 cm}
@@ -77,9 +77,9 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item Participated in designing and operating real-time event-driven data pipelines using AWS Cloud services
-        \item Deployed automated CI/CD infrastructure using Jenkins, significantly reducing application deployment times
-        \item Optimized database schema structures and resolved high-throughput I/O bottlenecks in MongoDB and MySQL environments
+        \item Design and operate real-time, event-driven data pipelines on AWS cloud services
+        \item Deploy automated CI/CD infrastructure with Jenkins to shorten and stabilise application deployment
+        \item Optimise database schema structures and resolve high-throughput I/O bottlenecks in MongoDB and MySQL environments
     \end{highlights}
 \end{onecolentry}
 
@@ -87,10 +87,11 @@
 \begin{onecolentry}
 \begin{highlights}
     \item \textbf{Virtualization \& Servers:} VMware vSphere, Proxmox VE, Server Hardware (Dell/HPE)
+    \item \textbf{Containers \& Platform:} Kubernetes (RKE2/k8s/k3s), Rancher, Docker, Helm, private OCI registry
     \item \textbf{Storage \& Backup:} SAN/NAS Storage, Veeam Backup \& Replication, SRM, Disaster Recovery
-    \item \textbf{Network \& Security:} VLAN, Subnetting, NGFW, WAF, DrayTek, VPN (WireGuard), Zero-Trust Architecture
-    \item \textbf{Systems \& Services:} Windows Server (AD DS, DNS, DHCP), Linux Administration, SSO/MFA
-    \item \textbf{Observability:} Zabbix, LibreNMS, Grafana, SNMP Syslog
+    \item \textbf{Network \& Security:} VLAN, Subnetting, NGFW, WAF, DrayTek, VPN (WireGuard), Zero-Trust Architecture, Container Hardening (non-root, seccomp, NetworkPolicy)
+    \item \textbf{Systems \& Services:} Windows Server (AD DS, DNS, DHCP), Linux Administration, Ansible, SSO/MFA
+    \item \textbf{Observability:} Zabbix, LibreNMS, Grafana, SNMP Syslog, alert engineering
 \end{highlights}
 \end{onecolentry}
 

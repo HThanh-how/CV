@@ -1,10 +1,10 @@
 \section{Introduction}
 \begin{onecolentry}
     \begin{highlights}
-        \item \textbf{DevSecOps \& Platform Engineer} with \textbf{4+ years} across cloud-native platform engineering, backend development (Golang), and enterprise/telecom infrastructure --- currently owning production Kubernetes platforms serving a national-scale digital-twin and geospatial system
-        \item \textbf{DevSecOps:} shift-left security in CI/CD (SAST, SCA, secret and container image scanning), CVE remediation, container hardening, and least-privilege platform policy
-        \item \textbf{MLOps \& Data:} GPU compute operations (NVIDIA A100), CI/CD for computer-vision model services, experiment tracking, and streaming/batch data pipelines (Kafka, CDC, Airflow, Spark)
-        \item \textbf{Infrastructure \& SRE:} Kubernetes (RKE2/k3s), on-prem IDC, virtualization, observability, incident root-cause analysis, and zero-downtime release engineering
+        \item \textbf{DevSecOps \& Platform Engineer} with \textbf{4+ years} across cloud-native platform engineering, backend development (Golang) and enterprise/telecom infrastructure --- able to own a production Kubernetes platform end-to-end, from bare metal to release
+        \item \textbf{DevSecOps:} shift-left security in CI/CD (SAST, SCA, secret and container image scanning), CVE and dependency remediation, container hardening, and least-privilege platform policy
+        \item \textbf{MLOps \& Data:} GPU compute operations, CI/CD for computer-vision model services, experiment tracking, and streaming/batch data pipelines (Kafka, CDC, Airflow, Spark)
+        \item \textbf{Infrastructure \& SRE:} Kubernetes (RKE2/k3s), on-prem IDC, virtualization, observability engineering, incident root-cause analysis, and zero-downtime release engineering
     \end{highlights}
 \end{onecolentry}
 
@@ -32,16 +32,16 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item Platform owner for a production on-premises \textbf{Kubernetes (RKE2)} estate --- bare-metal nodes totalling \textbf{140 vCPU / 400+ GB RAM / NVIDIA A100 80GB}, running \textbf{100+ pods} across 20+ namespaces and 70+ deployments at 99\% workload health
-        \item Built and operate \textbf{30+ CI/CD pipelines} (Jenkins multibranch, GitLab CI) spanning .NET, Go, Node.js and Python/AI services --- build, test, scan, publish to a private OCI registry, and deploy via Rancher; standardised the pipeline template and rolled it to 18 repositories through GitLab API automation
-        \item \textbf{DevSecOps:} embedded shift-left security into every pipeline --- \textbf{Trivy} image/filesystem scanning, \textbf{gitleaks} secret detection and \textbf{SonarQube} quality gates; led a security audit across \textasciitilde30 repositories and drove remediation of critical dependency advisories
-        \item Hardened the container platform: non-root workloads with enforced \texttt{runAsNonRoot}/\texttt{seccomp} profiles, NetworkPolicy segmentation, registry pull secrets, and removal of committed credentials from source history
-        \item Delivered a zero-downtime \textbf{.NET 6 $\rightarrow$ .NET 8} migration of two core microservices --- eliminated 16 shadowed legacy assemblies by moving to \texttt{FrameworkReference}, cleared 4 HIGH-severity advisories, and rebuilt images across a base-OS change (PEP 668 virtualenv, native library resolution) with pre-flight validation against production configuration
-        \item Root-caused a multi-hour production outage to a global .NET roll-forward override; fixed at source and hardened the platform afterwards with \textbf{startup/readiness probes} and resource governance, converting disruptive restarts into zero-downtime rolling updates
-        \item \textbf{MLOps:} operate GPU compute (A100 80GB) and CI/CD for computer-vision model services --- object/text detection, licence-plate recognition, image anonymisation and HD-map generation --- alongside \textbf{MLflow} experiment tracking and \textbf{Airflow / Spark / NiFi} data pipelines
-        \item \textbf{Data \& streaming:} deployed \textbf{Debezium / Kafka Connect} change-data-capture on PostgreSQL logical replication with WAL-retention safeguards; operate Kafka, Redis, Elasticsearch, MongoDB, PostgreSQL/PostGIS and \textbf{MinIO} object storage
-        \item \textbf{Observability:} built centralised \textbf{Zabbix + Grafana} monitoring --- custom templates, low-level discovery, per-host threshold tuning and severity-based Telegram escalation with rendered graphs; removed chronic alert noise that had been masking genuine hardware failure
-        \item Operate the \textbf{Nginx} edge tier: TLS termination via Cloudflare Tunnel, credentialed CORS, WebSocket/SignalR upgrade paths, and vector-tile delivery for 3D geospatial and BIM/CityGML workloads
+        \item \textbf{Kubernetes platform ownership:} run production on-premises \textbf{RKE2} clusters end-to-end --- cluster lifecycle and upgrades, namespace and workload design, scheduling on GPU-enabled bare metal, persistent storage, ingress and capacity planning
+        \item \textbf{CI/CD engineering:} design and operate multibranch pipelines (\textbf{Jenkins}, \textbf{GitLab CI}) for .NET, Go, Node.js and Python/AI services --- build, test, scan, publish to a private OCI registry and deploy through Rancher; standardise a pipeline template and roll it across an organisation through API automation
+        \item \textbf{DevSecOps:} embed shift-left security into every pipeline --- \textbf{Trivy} image and filesystem scanning, \textbf{gitleaks} secret detection, \textbf{SonarQube} quality gates --- and lead repository-wide security audits with follow-through on dependency and CVE remediation
+        \item \textbf{Platform hardening:} enforce non-root workloads with \texttt{runAsNonRoot}/\texttt{seccomp} profiles, NetworkPolicy segmentation, registry pull secrets and least-privilege access; remove committed credentials from source history
+        \item \textbf{Release engineering:} plan and deliver zero-downtime runtime and framework migrations of production microservices --- untangling legacy dependencies, absorbing base-OS changes and validating against real production configuration before cut-over
+        \item \textbf{Reliability \& incident response:} drive root-cause analysis of production incidents, fix at source rather than by restart, and harden afterwards with startup/readiness probes and resource governance so releases become zero-downtime rolling updates
+        \item \textbf{MLOps:} operate GPU compute and CI/CD for computer-vision model services --- object and text detection, licence-plate recognition, image anonymisation, map generation --- with \textbf{MLflow} experiment tracking and \textbf{Airflow / Spark / NiFi} pipelines
+        \item \textbf{Data \& streaming:} build change-data-capture with \textbf{Debezium / Kafka Connect} on PostgreSQL logical replication with WAL-retention safeguards; operate Kafka, Redis, Elasticsearch, MongoDB, PostgreSQL/PostGIS and \textbf{MinIO} object storage
+        \item \textbf{Observability engineering:} build centralised \textbf{Zabbix + Grafana} monitoring --- custom templates, low-level discovery, per-host threshold tuning and severity-based escalation with rendered graphs --- and tune out chronic alert noise so real failures surface
+        \item \textbf{Edge \& delivery:} operate the \textbf{Nginx} edge tier --- TLS termination via Cloudflare Tunnel, credentialed CORS, WebSocket/SignalR upgrade paths, and vector-tile delivery for 3D geospatial and BIM/CityGML workloads
     \end{highlights}
 \end{onecolentry}
 \vspace{0.2 cm}
@@ -53,12 +53,12 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item RAN Optimization Specialist: independently analysed, audited and optimised 4G/5G radio networks on Ericsson and Nokia equipment --- improving KPIs through RF coverage tuning, drop-call resolution and congestion mitigation
-        \item Architected and deployed high-availability enterprise IT infrastructure across Dell/HPE physical servers and tiered SAN/NAS storage, leading full integration lifecycles from site survey and HLD/LLD design through pilot and UAT to handover
-        \item Engineered scalable virtualization clusters on VMware vSphere and Proxmox VE with High Availability, vMotion and DRS to maximise system availability
-        \item Administered centralised Microsoft enterprise infrastructure --- Active Directory Domain Services, highly available DNS/DHCP, Network Policy Server and File Services --- alongside Core/Distribution/Access network design with VLAN routing and IP subnetting
-        \item Enforced telecom-grade security posture (NGFW, WAF, site-to-site VPN, Layer 7 load balancing) and governed Disaster Recovery using Veeam Backup \& Replication, SRM and multi-site replication to meet strict RPO/RTO targets
-        \item Centralised observability with LibreNMS, Zabbix and Grafana; engineered \textbf{Golang} backend microservices for telecom data analytics pipelines and maintained Python-based Smart OTP authentication
+        \item \textbf{RAN optimization:} independently analyse, audit and optimise 4G/5G radio networks on Ericsson and Nokia equipment --- RF coverage tuning, drop-call resolution and congestion mitigation against network KPIs
+        \item \textbf{Enterprise infrastructure:} architect and deploy high-availability infrastructure on Dell/HPE physical servers and tiered SAN/NAS storage, leading full integration lifecycles from site survey and HLD/LLD design through pilot and UAT to handover
+        \item \textbf{Virtualization:} engineer VMware vSphere and Proxmox VE clusters with High Availability, vMotion and DRS
+        \item \textbf{Microsoft enterprise \& networking:} administer Active Directory Domain Services, highly available DNS/DHCP, Network Policy Server and File Services; design Core/Distribution/Access networks with VLAN routing and IP subnetting
+        \item \textbf{Security \& disaster recovery:} enforce telecom-grade security posture (NGFW, WAF, site-to-site VPN, Layer 7 load balancing) and govern DR with Veeam Backup \& Replication, SRM and multi-site replication against defined RPO/RTO targets
+        \item \textbf{Monitoring \& backend:} centralise observability with LibreNMS, Zabbix and Grafana; engineer \textbf{Golang} backend microservices for telecom data analytics and maintain Python-based Smart OTP authentication
     \end{highlights}
 \end{onecolentry}
 \vspace{0.2 cm}
@@ -70,12 +70,12 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item Built an order-processing platform (Golang, gRPC, DDD) integrating Shopee, Lazada and TikTok with inventory versioning and distributed locking, exposed through a documented API gateway with Redis caching
-        \item Designed and operated on-prem IDC infrastructure (Proxmox VE, Kubernetes, NAS storage, networking) with HA failover and hot/warm/cold storage tiering for data lifecycle management
-        \item Configured MySQL/PostgreSQL replication (master-slave, multi-master) for high availability
-        \item Architected a zero-trust security platform (Cloudflare ZeroTrust, secure tunnels, WAF, DDoS protection) and a company-wide secure network (DrayTek firewalls, Headscale with WireGuard/Tailscale)
-        \item Built SRE monitoring and CI/CD pipelines (GitHub Actions, Drone CI); deployed k8s/k3s clusters via Ansible with Longhorn persistent storage
-        \item Implemented Authentik as the centralised identity provider (SSO, MFA, RBAC) for internal services
+        \item \textbf{Backend architecture:} build order-processing platforms in \textbf{Golang} (gRPC, DDD) integrating e-commerce marketplaces, with inventory versioning, distributed locking, Redis caching and a documented API gateway
+        \item \textbf{On-prem IDC:} design and operate private datacentre infrastructure (Proxmox VE, Kubernetes, NAS storage, networking) with HA failover and hot/warm/cold storage tiering for data lifecycle management
+        \item \textbf{Database availability:} configure MySQL/PostgreSQL replication topologies (master-slave, multi-master) for high availability
+        \item \textbf{Zero-trust security:} architect secure access platforms (Cloudflare ZeroTrust, secure tunnels, WAF, DDoS protection) and company-wide secure networking (DrayTek firewalls, Headscale with WireGuard/Tailscale)
+        \item \textbf{SRE \& automation:} build monitoring and CI/CD pipelines (GitHub Actions, Drone CI) and provision k8s/k3s clusters via Ansible with Longhorn persistent storage
+        \item \textbf{Identity:} implement Authentik as a centralised identity provider (SSO, MFA, RBAC) for internal services
     \end{highlights}
 \end{onecolentry}
 \vspace{0.2 cm}
@@ -87,9 +87,9 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item Built Rust backend modules for cross-platform transaction processing with encryption and secure data handling
-        \item Designed a real-time event-driven data pipeline on AWS EventBridge to sync Supabase with legacy systems
-        \item Engineered RESTful APIs and \textbf{Golang} microservices for product catalogue and high-throughput order management; mentored junior developers on backend architecture and performance optimisation
+        \item Build backend modules in Rust for cross-platform transaction processing with encryption and secure data handling
+        \item Design event-driven, real-time data pipelines on AWS to synchronise modern and legacy systems
+        \item Engineer RESTful APIs and \textbf{Golang} microservices for catalogue and high-throughput order management; mentor junior developers on backend architecture and performance optimisation
     \end{highlights}
 \end{onecolentry}
 \vspace{0.2 cm}
@@ -101,8 +101,8 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item Developed and maintained RESTful APIs with SpringBoot (Java) for core business modules, designing database schemas and data access layers for high-throughput read/write workloads
-        \item Optimised MongoDB/MySQL queries through indexing strategies and profiling to cut system latency, and established a Jenkins CI/CD pipeline for automated testing and deployment
+        \item Develop and maintain RESTful APIs with SpringBoot (Java), designing database schemas and data access layers for high-throughput read/write workloads
+        \item Optimise MongoDB/MySQL queries through indexing strategies and profiling, and establish Jenkins CI/CD pipelines for automated testing and deployment
     \end{highlights}
 \end{onecolentry}
 
@@ -112,7 +112,7 @@
 \begin{highlights}
     \item \textbf{DevSecOps:} Trivy, gitleaks, SonarQube (SAST/SCA), CVE \& dependency remediation, container hardening (non-root, seccomp), NetworkPolicy, secret management, Zero-Trust, NGFW/WAF
     \item \textbf{Kubernetes \& CI/CD:} RKE2, k8s/k3s, Rancher, Helm, Docker, containerd, private OCI registry, probes \& resource governance; Jenkins (multibranch), GitLab CI, GitHub Actions, Drone CI
-    \item \textbf{MLOps \& Data Engineering:} NVIDIA GPU operations (A100, CUDA), MLflow, computer-vision model serving; Kafka, Debezium/Kafka Connect (CDC), Apache Airflow, Spark, NiFi, Elasticsearch, MinIO (S3)
+    \item \textbf{MLOps \& Data Engineering:} NVIDIA GPU operations (CUDA), MLflow, computer-vision model serving; Kafka, Debezium/Kafka Connect (CDC), Apache Airflow, Spark, NiFi, Elasticsearch, MinIO (S3)
     \item \textbf{Databases:} PostgreSQL/PostGIS (logical replication, tuning), MySQL, MongoDB, Redis, DuckDB
     \item \textbf{Observability \& SRE:} Zabbix, Grafana, LibreNMS, alert engineering, incident root-cause analysis, DR/backup (Veeam, RPO/RTO)
     \item \textbf{Infrastructure \& Networking:} On-Prem IDC, Proxmox VE, VMware vSphere (HA/vMotion/DRS), Linux, Ansible, SAN/NAS tiering, Nginx (reverse proxy, WebSocket, TLS), Cloudflare Tunnel/ZeroTrust, VLAN, Load Balancing, VPN (WireGuard/Tailscale), NGFW/WAF
@@ -128,6 +128,6 @@
         \item \textbf{Outstanding Employee} - Kays.vn (2023)
         \item \textbf{Most Promising Intern Award} - IVS Technology Solutions (2022)
         \item Academic Excellence Scholarship - HCMUT (2019, 2022)
-        \item Student Scholarship Project Award (Score: 9.30/10) - HCMUT (2022)
+        \item Student Scholarship Project Award - HCMUT (2022)
     \end{highlights}
 \end{onecolentry}
