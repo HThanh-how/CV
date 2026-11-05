@@ -2,23 +2,15 @@
 \begin{onecolentry}
     \begin{highlights}
         \item Backend Developer \& DevOps Engineer with \textbf{4+ years of Golang backend experience}, specializing in high-performance microservices architectures and systems automation
-        \item \textbf{Software:} Expert in Golang, gRPC, Domain-Driven Design (DDD), Event-Driven Architecture, and large-scale Data Pipelines
-        \item \textbf{DevOps \& Cloud:} Advanced proficiency in Kubernetes (RKE2/K8s/K3s), CI/CD Pipelines (Jenkins, GitLab CI, GitHub Actions, Drone CI), and SRE Observability (Zabbix, Prometheus, Grafana)
     \end{highlights}
 \end{onecolentry}
 
-\section{Education}
+\section{Education \& Languages}
 \begin{twocolentry}{\textit{2019 -- 2023}}
     \textbf{Ho Chi Minh City University of Technology - Vietnam National University (VNU-HCM)}\\[4pt]
-    \textit{Bachelor of Science in Computer Science}
+    \textit{Bachelor of Science in Computer Science} \\[2pt]
+    English: IELTS 6.0
 \end{twocolentry}
-
-\section{Languages}
-\begin{onecolentry}
-    \begin{highlights}
-        \item English, IELTS: 6.0
-    \end{highlights}
-\end{onecolentry}
 
 \section{Experience}
 
@@ -29,11 +21,13 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item \textbf{Kubernetes Platform Ownership:} Run production on-premises \textbf{RKE2} clusters end-to-end --- cluster lifecycle and upgrades, namespace and workload design, scheduling on GPU-enabled bare metal, persistent storage, ingress and capacity planning
-        \item \textbf{CI/CD Engineering:} Design and operate multibranch pipelines (Jenkins, GitLab CI) across .NET, Go, Node.js and Python/AI services --- build, test, scan, publish to a private OCI registry, deploy via Rancher; standardise a pipeline template and roll it across an organisation through API automation
-        \item \textbf{DevSecOps:} Embed shift-left security into every pipeline --- \textbf{Trivy} image and filesystem scanning, \textbf{gitleaks} secret detection, \textbf{SonarQube} quality gates --- and harden workloads with \texttt{runAsNonRoot}/\texttt{seccomp} and NetworkPolicy segmentation
+        \item \textbf{Kubernetes Platform:} Run production on-premises \textbf{RKE2} clusters end-to-end; migrate RKE1 to RKE2 and Rancher to Helm with preserved Service addresses, pre-loaded images for restricted networks and a tested rollback path
+        \item \textbf{CI/CD \& DevSecOps:} Multibranch pipelines (Jenkins, GitLab CI) with \textbf{Trivy}, \textbf{gitleaks} and \textbf{SonarQube} gates; \textbf{CrowdSec} behaviour-based detection on the edge tier with custom scenarios
+        \item \textbf{Platform Hardening:} Non-root and \texttt{seccomp} workloads with NetworkPolicy segmentation; move credentials from plain environment variables and config files into Kubernetes Secrets, with scripted backup and rollback
+        \item \textbf{Database High Availability:} PostgreSQL clusters with \textbf{Patroni}, etcd and \textbf{HAProxy}, pooled through \textbf{PgBouncer} and \textbf{PgDog} on Kubernetes; switchover and failover verified by drill
         \item \textbf{Data \& Streaming:} Build change-data-capture with \textbf{Debezium / Kafka Connect} on PostgreSQL logical replication with WAL-retention safeguards; operate Kafka, Redis, Elasticsearch, MongoDB and \textbf{MinIO} object storage
         \item \textbf{MLOps:} Operate GPU compute and CI/CD for computer-vision model services, with \textbf{MLflow} experiment tracking and \textbf{Airflow / Spark / NiFi} data pipelines
+        \item \textbf{Log Platform:} Elasticsearch/Kibana on \textbf{ECK} with Logstash and Filebeat --- mTLS through cert-manager, data streams with ILM retention and source-level noise filtering
         \item \textbf{Release Engineering \& SRE:} Root-cause production incidents and fix at source rather than by restart, then harden with startup/readiness probes and resource governance so releases become zero-downtime rolling updates
     \end{highlights}
 \end{onecolentry}
@@ -48,8 +42,7 @@
     \begin{highlights}
         \item \textbf{Backend Engineering:} Build core microservices in \textbf{Golang} for high-throughput telecom data pipelines --- real-time processing of subscriber data, efficient aggregation and stable behaviour under heavy load
         \item \textbf{Authentication Infrastructure:} Maintain and scale Python-based multi-factor (Smart OTP) authentication for enterprise services, with availability and low latency as design constraints
-        \item \textbf{SRE \& Observability:} Centralise observability across LibreNMS, Zabbix, Prometheus and Grafana --- real-time monitoring, SNMP-based alerting for network devices and faster incident resolution
-        \item \textbf{Container Orchestration:} Run containerised workloads on Docker and Kubernetes with automated failover and dynamic scaling of microservices
+        \item \textbf{SRE \& Observability:} Centralise observability across Zabbix, Prometheus and Grafana --- real-time monitoring, SNMP-based alerting for network devices and faster incident resolution
         \item \textbf{CI/CD \& Automation:} Architect automated pipelines and apply Infrastructure as Code (Ansible) for consistent, repeatable, zero-downtime deployments across environments
     \end{highlights}
 \end{onecolentry}
@@ -62,13 +55,10 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item \textbf{Backend Architecture:} Build order-processing platforms in \textbf{Golang} (gRPC, DDD) integrating e-commerce marketplaces --- inventory versioning, distributed locking, automated retries and document generation
-        \item \textbf{API Platform:} Develop Golang API services behind a documented gateway (Swagger/Scalar) with Redis caching, rate limiting and webhook-driven integration
-        \item \textbf{On-Prem IDC:} Design and operate private datacentre infrastructure (Proxmox VE, Kubernetes, NAS storage, networking) with VM isolation, HA failover and automated provisioning
+        \item \textbf{Backend Architecture:} Build order-processing platforms and Golang API services (gRPC, DDD) integrating e-commerce marketplaces --- inventory versioning, distributed locking, Redis caching and Swagger/Scalar documentation
+        \item \textbf{On-Prem IDC:} Design and operate private datacentre infrastructure (Proxmox VE, Kubernetes, NAS storage) with VM isolation, HA failover and automated provisioning
         \item \textbf{Storage \& Databases:} Implement hot/warm/cold storage tiering for data lifecycle management and configure MySQL/PostgreSQL replication topologies (master-slave, multi-master) for high availability
-        \item \textbf{Security \& Identity:} Architect zero-trust security (Cloudflare ZeroTrust, secure tunnels, WAF, DDoS protection), company-wide secure networking (DrayTek firewalls, Headscale with Tailscale/WireGuard) and Authentik as a centralised IdP (SSO, MFA, RBAC)
-        \item \textbf{SRE \& CI/CD:} Build monitoring, HA architecture and automated deployment pipelines (GitHub Actions, Drone CI); provision k8s/k3s clusters via Ansible with Longhorn persistent storage
-        \item \textbf{Backup \& Recovery:} Establish automated backup and restoration procedures for VMs, databases and application data
+        \item \textbf{SRE \& CI/CD:} Build monitoring, HA architecture and automated deployment pipelines (GitHub Actions); provision k8s/k3s clusters via Ansible with Longhorn persistent storage
     \end{highlights}
 \end{onecolentry}
 \vspace{0.2 cm}
@@ -80,10 +70,7 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item Develop cross-platform transaction dashboards (Tauri) backed by Rust security modules
-        \item Build product-facing pages in Next.js with attention to SEO and rendering performance
-        \item Orchestrate real-time data synchronisation between modern and legacy systems using event-driven AWS services
-        \item Mentor junior developers in TypeScript best practices and performance optimisation
+        \item Build Next.js product pages and Tauri transaction dashboards backed by Rust security modules, with real-time AWS data synchronisation between modern and legacy systems
     \end{highlights}
 \end{onecolentry}
 \vspace{0.2 cm}
@@ -95,39 +82,34 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item Lead frontend development in Next.js/React.js with mobile-first responsive design, SSR and lazy loading for faster content delivery
-        \item Implement SpringBoot APIs for data integration and optimise MongoDB/MySQL queries through indexing and profiling
-        \item Establish Jenkins CI/CD pipelines for automated testing and deployment
+        \item Lead frontend development in Next.js/React.js with responsive design and SSR; implement SpringBoot APIs and Jenkins CI/CD pipelines
     \end{highlights}
 \end{onecolentry}
 
-\section{Technical Skills \& Interests}
+\section{Technical Skills}
 \begin{onecolentry}
 \begin{highlights}
-    \item \textbf{Programming:} Go, C/C++, Python, JavaScript, Java, Rust
+    \item \textbf{Programming:} Go, Python, JavaScript, Rust
     \item \textbf{Backend:} gRPC, Domain-Driven Design (DDD), Microservices, API Gateway, Event-Driven Architecture
     \item \textbf{Infrastructure:} On-Prem IDC, Proxmox VE, Kubernetes (RKE2/K8s/K3s), Rancher, Helm, Platform Engineering
     \item \textbf{Architecture:} End-to-End System Design, Scalable Platforms, Infrastructure as Code
-    \item \textbf{SRE:} Monitoring, High Availability, Incident Root-Cause Analysis, SLA Management
-    \item \textbf{Database:} MySQL/PostgreSQL (Replication, Master-Slave, Multi-Master), MongoDB, Redis, DuckDB
+    \item \textbf{SRE:} Monitoring, High Availability, Incident Root-Cause Analysis, SLA Management, ECK, Elasticsearch/Kibana, Logstash, Filebeat
+    \item \textbf{Database:} MySQL/PostgreSQL (Replication, Master-Slave, Multi-Master), Patroni, HAProxy, PgBouncer, PgDog, MongoDB, Redis
     \item \textbf{Data \& Streaming:} Kafka, Debezium/Kafka Connect (CDC), Airflow, Spark, NiFi, Elasticsearch, MinIO (S3)
     \item \textbf{Storage:} NAS, Hot/Warm/Cold Archive, Storage Tiering, Data Lifecycle Management
-    \item \textbf{Security:} Trivy, gitleaks, SonarQube, Container Hardening, Cloudflare ZeroTrust, Secure Tunnels, Zero-Trust Architecture
+    \item \textbf{Security:} Trivy, gitleaks, SonarQube, CrowdSec, Container Hardening, Cloudflare ZeroTrust, Secure Tunnels, Zero-Trust Architecture
     \item \textbf{Networking:} VLAN, Load Balancing, Network Segmentation, VPN (Tailscale/WireGuard)
-    \item \textbf{DevOps:} Docker, Ansible, Jenkins, GitLab CI, GitHub Actions, Drone CI, Nginx, CI/CD Pipelines
+    \item \textbf{DevOps:} Docker, Ansible, Jenkins, GitLab CI, GitHub Actions, Nginx, CI/CD Pipelines
     \item \textbf{Identity:} Authentik (SSO, MFA, RBAC)
     \item \textbf{Web:} Next.js, React.js, SpringBoot, Tauri, Electron
     \item \textbf{APIs:} gRPC, REST, Swagger, Scalar
 \end{highlights}
 \end{onecolentry}
 
-\section{Achievements}
+\section{Publications \& Achievements}
 \begin{onecolentry}
     \begin{highlights}
-        \item \textbf{Best Solution Award} - ActsOne (2024)
-        \item \textbf{Outstanding Employee} - Kays.vn (2023)
-        \item \textbf{Most Promising Intern Award} - IVS Technology Solutions (2022)
-        \item \textbf{Academic Excellence Scholarship} - HCMUT (2019, 2022)
-        \item \textbf{Student Scholarship Project Award} - HCMUT (2022)
+        \item H.-T. Pham, A. Truong, ``How Optimistic Is Your Intrusion-Detection Benchmark? Leakage-Resistant Evaluation and Measured Serving Cost,'' \textit{SOICT 2026} --- accepted for oral presentation, to appear in Springer CCIS
+        \item \textbf{Best Solution Award} - ActsOne (2024); \textbf{Outstanding Employee} - Kays.vn (2023)
     \end{highlights}
 \end{onecolentry}

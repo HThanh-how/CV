@@ -29,11 +29,12 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item \textbf{Container Platform}: Own production on-premises \textbf{Kubernetes (RKE2)} clusters end-to-end --- cluster lifecycle and upgrades, workload and namespace design, scheduling on GPU-enabled bare metal, persistent storage and capacity planning
-        \item \textbf{Platform Security}: Embed \textbf{Trivy}, \textbf{gitleaks} and \textbf{SonarQube} scanning into CI/CD; harden workloads with non-root execution, \texttt{seccomp} profiles and NetworkPolicy segmentation; lead repository-wide security audits and remediation
-        \item \textbf{Observability}: Build centralised \textbf{Zabbix + Grafana} monitoring --- custom templates, low-level discovery, per-host threshold tuning and severity-based escalation with rendered graphs --- and tune out chronic alert noise so real failures surface
-        \item \textbf{Edge \& Networking}: Operate the \textbf{Nginx} edge tier --- TLS termination via Cloudflare Tunnel, credentialed CORS, WebSocket upgrade paths and vector-tile delivery for 3D geospatial workloads
+        \item \textbf{Container Platform}: Own production on-premises \textbf{Kubernetes (RKE2)} clusters end-to-end; migrate RKE1 to RKE2 and Rancher to Helm with preserved Service addresses, pre-loaded images for restricted networks and a tested rollback path
+        \item \textbf{Platform Security}: Scan with \textbf{Trivy}, \textbf{gitleaks} and \textbf{SonarQube} in CI/CD; non-root workloads with \texttt{seccomp} and NetworkPolicy; credentials in Kubernetes Secrets with scripted backup and rollback; \textbf{CrowdSec} detection at the edge
+        \item \textbf{Observability}: Zabbix + Grafana monitoring with custom templates and per-host threshold tuning; Elasticsearch/Kibana on \textbf{ECK} with Logstash and Filebeat, mTLS, ILM data streams and source-level noise filtering
+        \item \textbf{Edge \& Networking}: Operate the \textbf{Nginx} edge tier --- TLS via Cloudflare Tunnel, WebSocket upgrades and vector-tile delivery for 3D geospatial workloads; clustered \textbf{GeoServer} with JMS catalogue sync and broker failover
         \item \textbf{Data Infrastructure}: Build \textbf{Debezium / Kafka Connect} CDC on PostgreSQL logical replication with WAL-retention safeguards; operate Kafka, Redis, Elasticsearch, MongoDB, PostgreSQL/PostGIS and \textbf{MinIO} object storage
+        \item \textbf{Database High Availability}: PostgreSQL clusters with \textbf{Patroni}, etcd and \textbf{HAProxy}, pooled through \textbf{PgBouncer} and \textbf{PgDog} on Kubernetes; switchover and failover verified by drill
         \item \textbf{Incident Response}: Root-cause production incidents and fix at source rather than by restart, then introduce startup/readiness probes and resource governance for zero-downtime rolling updates
     \end{highlights}
 \end{onecolentry}
@@ -49,7 +50,7 @@
         \item \textbf{Virtualization Infrastructure}: Architect and manage highly available (HA, DRS) VMware/Proxmox clusters across physical servers (Dell/HPE) and tiered SAN/NAS storage arrays
         \item \textbf{Microsoft Enterprise}: Administer a secure, centralized Windows environment with full ownership of Active Directory (AD DS), highly available DNS/DHCP, and Policy Servers (NPS)
         \item \textbf{Network \& Security}: Design Core/Access routing architectures and enforce stringent security postures using NGFW, WAF, secure Site-to-Site VPNs, and Layer 7 Load Balancers
-        \item \textbf{Disaster Recovery \& Observability}: Govern Disaster Recovery strategies (Veeam, SRM) against defined RPO/RTO targets; centralize observability using LibreNMS, Zabbix and Grafana
+        \item \textbf{Disaster Recovery \& Observability}: Govern Disaster Recovery strategies (Veeam, SRM) against defined RPO/RTO targets; centralize observability using Zabbix and Grafana
         \item \textbf{Systems Integration}: Lead complete integration lifecycles for complex telecom infrastructure projects, including authoring HLD/LLD design documents and UAT execution
     \end{highlights}
 \end{onecolentry}
@@ -64,7 +65,7 @@
     \begin{highlights}
         \item \textbf{On-Premise IDC}: Design and operate internal on-prem IDC infrastructure on Proxmox VE clustering with comprehensive HA failover mechanisms
         \item \textbf{Storage \& Databases}: Implement hot/warm/cold storage tiering on NAS systems and configure complex replication topologies for MySQL/PostgreSQL clusters
-        \item \textbf{Enterprise Networking}: Establish secure company-wide routing infrastructure (DrayTek firewalls) and build enterprise VPN solutions (Headscale, Tailscale, WireGuard)
+        \item \textbf{Enterprise Networking}: Establish secure company-wide routing infrastructure and build enterprise VPN solutions (Headscale, Tailscale, WireGuard)
         \item \textbf{Zero-Trust Security}: Architect internal Zero-Trust security platforms (Cloudflare secure tunnels) and integrate Authentik as a centralized IdP (SSO, MFA, RBAC)
     \end{highlights}
 \end{onecolentry}
@@ -78,8 +79,7 @@
 \begin{onecolentry}
     \begin{highlights}
         \item Design and operate real-time, event-driven data pipelines on AWS cloud services
-        \item Deploy automated CI/CD infrastructure with Jenkins to shorten and stabilise application deployment
-        \item Optimise database schema structures and resolve high-throughput I/O bottlenecks in MongoDB and MySQL environments
+        \item Optimise MongoDB and MySQL schemas and queries to resolve high-throughput I/O bottlenecks, and deploy automated Jenkins CI/CD pipelines
     \end{highlights}
 \end{onecolentry}
 
@@ -87,18 +87,24 @@
 \begin{onecolentry}
 \begin{highlights}
     \item \textbf{Virtualization \& Servers:} VMware vSphere, Proxmox VE, Server Hardware (Dell/HPE)
-    \item \textbf{Containers \& Platform:} Kubernetes (RKE2/k8s/k3s), Rancher, Docker, Helm, private OCI registry
+    \item \textbf{Containers \& Platform:} Kubernetes (RKE2/k8s/k3s), Rancher, Docker, Helm, private OCI registry, Patroni, HAProxy, PgBouncer, PgDog
     \item \textbf{Storage \& Backup:} SAN/NAS Storage, Veeam Backup \& Replication, SRM, Disaster Recovery
-    \item \textbf{Network \& Security:} VLAN, Subnetting, NGFW, WAF, DrayTek, VPN (WireGuard), Zero-Trust Architecture, Container Hardening (non-root, seccomp, NetworkPolicy)
+    \item \textbf{Network \& Security:} VLAN, Subnetting, NGFW, WAF, VPN (WireGuard), Zero-Trust Architecture, Container Hardening (non-root, seccomp, NetworkPolicy), CrowdSec
     \item \textbf{Systems \& Services:} Windows Server (AD DS, DNS, DHCP), Linux Administration, Ansible, SSO/MFA
-    \item \textbf{Observability:} Zabbix, LibreNMS, Grafana, SNMP Syslog, alert engineering
+    \item \textbf{Observability:} Zabbix, Grafana, SNMP Syslog, alert engineering, ECK, Elasticsearch/Kibana, Logstash, Filebeat
 \end{highlights}
+\end{onecolentry}
+
+\section{Publications}
+\begin{onecolentry}
+    \begin{highlights}
+        \item H.-T. Pham, A. Truong, ``How Optimistic Is Your Intrusion-Detection Benchmark? Leakage-Resistant Evaluation and Measured Serving Cost,'' \textit{SOICT 2026} --- accepted for oral presentation, to appear in Springer CCIS
+    \end{highlights}
 \end{onecolentry}
 
 \section{Achievements}
 \begin{onecolentry}
     \begin{highlights}
         \item \textbf{Best Solution Award} - ActsOne (2024)
-        \item Academic Excellence Scholarship - HCMUT (2019, 2022)
     \end{highlights}
 \end{onecolentry}

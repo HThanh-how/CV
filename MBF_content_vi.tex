@@ -12,18 +12,12 @@
     \end{highlights}
 \end{onecolentry}
 
-\section{Học vấn}
+\section{Học vấn \& Ngoại ngữ}
 \begin{twocolentry}{\textit{2019 -- 2023}}
     \textbf{Trường Đại học Bách Khoa TP.HCM - Đại học Quốc gia TP.HCM (VNU-HCM)}\\[4pt]
-    \textit{Chuyên ngành Khoa học Máy tính}
+    \textit{Chuyên ngành Khoa học Máy tính} \\[2pt]
+    Tiếng Anh: IELTS 6.0
 \end{twocolentry}
-
-\section{Ngoại ngữ}
-\begin{onecolentry}
-    \begin{highlights}
-        \item Tiếng Anh, IELTS: 6.0
-    \end{highlights}
-\end{onecolentry}
 
 \section{Kinh nghiệm Làm việc}
 
@@ -36,9 +30,11 @@
     \begin{highlights}
         \item Làm chủ trọn vòng đời nền tảng \textbf{Kubernetes (RKE2)} production on-premise --- cài đặt và nâng cấp cụm, thiết kế namespace và workload, điều phối tác vụ trên máy chủ vật lý có GPU, lưu trữ bền vững và hoạch định năng lực.
         \item Thiết kế và vận hành pipeline CI/CD multibranch (Jenkins, GitLab CI) cho dịch vụ .NET, Go, Node.js và Python/AI; chuẩn hóa khuôn pipeline và tự động nhân bản ra toàn tổ chức bằng API.
-        \item \textbf{DevSecOps:} tích hợp quét bảo mật vào mọi pipeline --- \textbf{Trivy} (ảnh container), \textbf{gitleaks} (lộ bí mật), \textbf{SonarQube} (chất lượng mã); gia cố workload chạy không quyền root với \texttt{seccomp} và phân tách mạng bằng NetworkPolicy.
-        \item \textbf{MLOps:} vận hành hạ tầng GPU và CI/CD cho các dịch vụ mô hình thị giác máy tính, cùng \textbf{MLflow} và luồng dữ liệu \textbf{Airflow / Spark / NiFi}.
+        \item \textbf{DevSecOps:} quét \textbf{Trivy}, \textbf{gitleaks}, \textbf{SonarQube} trong pipeline; gia cố workload không quyền root với \texttt{seccomp} và NetworkPolicy; chuyển thông tin xác thực sang Kubernetes Secret, có script sao lưu và khôi phục.
+        \item \textbf{MLOps \& phục vụ LLM:} vận hành GPU và CI/CD cho dịch vụ thị giác máy tính với \textbf{MLflow}; cổng LLM tự host (\textbf{llama-swap}, \textbf{vLLM}) trên GPU dùng chung, API tương thích OpenAI và xác thực bằng khoá.
         \item Xây dựng luồng bắt biến đổi dữ liệu (CDC) bằng \textbf{Debezium / Kafka Connect} trên PostgreSQL logical replication; vận hành Kafka, Redis, Elasticsearch, MongoDB, PostGIS và MinIO.
+        \item \textbf{Sẵn sàng cao cho CSDL:} dựng cụm PostgreSQL với \textbf{Patroni}, etcd và \textbf{HAProxy}, gom kết nối qua \textbf{PgBouncer} và \textbf{PgDog} trên Kubernetes; kiểm chứng switchover và failover bằng diễn tập.
+        \item \textbf{Nền tảng log:} Elasticsearch/Kibana trên \textbf{ECK} cùng Logstash và Filebeat --- mTLS qua cert-manager, data stream với ILM, lọc nhiễu ngay tại nguồn.
         \item Truy vết nguyên nhân gốc sự cố production và sửa tận gốc thay vì restart tạm thời, sau đó bổ sung \textbf{startup/readiness probe} cùng định mức tài nguyên để mọi lần phát hành trở thành cập nhật cuốn chiếu không downtime.
     \end{highlights}
 \end{onecolentry}
@@ -51,15 +47,11 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item Thiết kế, triển khai và tối ưu hóa hạ tầng CNTT doanh nghiệp tính sẵn sàng cao trên thiết bị vật lý (máy chủ Dell, HPE) và các giải pháp lưu trữ toàn diện (SAN/NAS hỗ trợ phân tầng lưu trữ).
-        \item Kiến trúc và quản trị các cụm ảo hóa quy mô lớn trên VMware vSphere và Proxmox VE với High Availability (HA), vMotion và Distributed Resource Scheduler (DRS) nhằm tối đa hóa thời gian hoạt động của hệ thống.
-        \item Dẫn dắt toàn bộ vòng đời tích hợp cho các dự án hạ tầng phức tạp: khảo sát thực địa, soạn thảo tài liệu thiết kế kỹ thuật (HLD/LLD), chỉ đạo giai đoạn chạy thử (pilot) và nghiệm thu (UAT) trước khi bàn giao.
-        \item Quản trị an toàn hệ thống Microsoft Enterprise tập trung: Active Directory Domain Services (AD DS), cụm DNS/DHCP sẵn sàng cao, Network Policy Server (NPS) và File Services.
-        \item Thiết kế kiến trúc mạng Core, Distribution và Access với định tuyến VLAN phức tạp cùng quy hoạch IP subnetting.
-        \item Đảm bảo an ninh nghiêm ngặt trên toàn hạ tầng viễn thông bằng Next-Generation Firewall (NGFW), Web Application Firewall (WAF), Site-to-Site VPN bảo mật và Layer 7 Load Balancer.
-        \item Thiết kế và vận hành chiến lược Khôi phục Thảm họa (DR) cùng bảo vệ dữ liệu liên tục bằng Veeam Backup \& Replication, SRM và nhân bản đa điểm theo mục tiêu RPO/RTO đã cam kết.
-        \item Tập trung hóa khả năng quan sát hệ thống qua LibreNMS, Zabbix và Grafana: giám sát hiệu năng thời gian thực, tổng hợp syslog và cảnh báo SNMP cho máy chủ, thiết bị mạng.
-        \item Thu hẹp khoảng cách giữa hạ tầng và phần mềm bằng việc duy trì hệ thống xác thực Smart OTP (Python) và luồng phân tích dữ liệu viễn thông.
+        \item Thiết kế và tối ưu hạ tầng CNTT tính sẵn sàng cao trên máy chủ Dell, HPE và SAN/NAS phân tầng; dẫn dắt vòng đời tích hợp từ khảo sát, HLD/LLD đến UAT và bàn giao.
+        \item Kiến trúc và quản trị cụm VMware vSphere và Proxmox VE với High Availability, vMotion và DRS.
+        \item Thiết kế mạng Core/Distribution/Access với VLAN; bảo vệ hạ tầng viễn thông bằng NGFW, WAF, Site-to-Site VPN và Layer 7 Load Balancer; quản trị Active Directory và DNS/DHCP sẵn sàng cao.
+        \item Vận hành DR bằng Veeam Backup \& Replication và SRM theo mục tiêu RPO/RTO; giám sát tập trung bằng Zabbix và Grafana.
+        \item Phát triển microservice \textbf{Golang} cho phân tích dữ liệu viễn thông; duy trì xác thực Smart OTP (Python).
     \end{highlights}
 \end{onecolentry}
 \vspace{0.2 cm}
@@ -71,13 +63,10 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item Xây dựng nền tảng xử lý đơn hàng (Golang, gRPC, DDD) tích hợp các sàn thương mại điện tử với cơ chế quản lý phiên bản tồn kho và khóa phân tán (distributed locking), phục vụ hoạt động thương mại số.
-        \item Thiết kế và vận hành hạ tầng IDC on-premise (Proxmox VE, Kubernetes, lưu trữ NAS, mạng) với cơ chế failover HA.
-        \item Triển khai chiến lược lưu trữ phân tầng hot/warm/cold trên hệ thống NAS để quản lý vòng đời dữ liệu quy mô lớn.
+        \item Xây dựng nền tảng xử lý đơn hàng (Golang, gRPC, DDD) tích hợp các sàn thương mại điện tử, với quản lý tồn kho theo phiên bản, khóa phân tán và Redis caching.
+        \item Thiết kế và vận hành hạ tầng IDC on-premise (Proxmox VE, Kubernetes, NAS) với failover HA và lưu trữ phân tầng hot/warm/cold.
         \item Cấu hình nhân bản MySQL/PostgreSQL (master-slave, multi-master) để đảm bảo tính sẵn sàng cao.
-        \item Kiến trúc nền tảng bảo mật zero-trust (Cloudflare ZeroTrust, đường hầm bảo mật, WAF, chống DDoS) và mạng lưới bảo mật toàn công ty (DrayTek firewall, Headscale với Tailscale/WireGuard).
-        \item Xây dựng hạ tầng giám sát SRE và pipeline CI/CD (GitHub Actions, Drone CI, Kubernetes) giúp rút ngắn thời gian đưa sản phẩm ra thị trường; triển khai cụm k8s/k3s qua Ansible với lưu trữ bền vững Longhorn.
-        \item Triển khai Authentik làm IdP trung tâm (SSO, MFA, RBAC) và phát triển hệ thống API bằng Golang với tài liệu Swagger/Scalar, Redis caching và API Gateway.
+        \item Xây dựng hạ tầng giám sát SRE và pipeline CI/CD (GitHub Actions); triển khai cụm k8s/k3s qua Ansible với lưu trữ bền vững Longhorn.
     \end{highlights}
 \end{onecolentry}
 \vspace{0.2 cm}
@@ -89,9 +78,7 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item Xây dựng các module backend đa nền tảng bằng Rust để xử lý giao dịch, hỗ trợ mã hóa và xử lý dữ liệu bảo mật.
-        \item Thiết kế và triển khai pipeline dữ liệu thời gian thực hướng sự kiện trên AWS để đồng bộ giữa hệ thống hiện đại và hệ thống cũ, phục vụ cá nhân hóa dữ liệu khách hàng.
-        \item Phát triển RESTful API và các dịch vụ backend cho phân hệ danh mục sản phẩm, quản lý đơn hàng; đào tạo (mentor) lập trình viên mới về mẫu kiến trúc backend và tối ưu hiệu năng.
+        \item Phát triển RESTful API và microservice \textbf{Golang} cho danh mục sản phẩm và đơn hàng, pipeline dữ liệu thời gian thực hướng sự kiện trên AWS, và module backend Rust xử lý giao dịch bảo mật.
     \end{highlights}
 \end{onecolentry}
 \vspace{0.2 cm}
@@ -103,33 +90,29 @@
 \end{twocolentry}
 \begin{onecolentry}
     \begin{highlights}
-        \item Phát triển và bảo trì RESTful API bằng SpringBoot (Java) cho các module nghiệp vụ cốt lõi, thiết kế schema cơ sở dữ liệu và tầng truy cập dữ liệu cho khối lượng đọc/ghi thông lượng cao.
-        \item Tối ưu truy vấn MongoDB/MySQL bằng lập chỉ mục và phân tích truy vấn, đồng thời xây dựng pipeline CI/CD bằng Jenkins tự động hóa kiểm thử và triển khai.
+        \item Phát triển và bảo trì RESTful API bằng SpringBoot (Java) cho các module nghiệp vụ cốt lõi, tối ưu truy vấn MongoDB/MySQL bằng chỉ mục, và xây dựng pipeline CI/CD bằng Jenkins.
     \end{highlights}
 \end{onecolentry}
 
-\section{Kỹ năng Công nghệ \& Sở thích}
+\section{Kỹ năng Công nghệ}
 \begin{onecolentry}
 \begin{highlights}
     \item \textbf{Phân tích Dữ liệu \& MarTech:} Data Pipelines, Event-driven Architecture, tích hợp API sàn thương mại điện tử
     \item \textbf{Lập trình:} Go, C/C++, Python, JavaScript, Java, Rust
     \item \textbf{Backend:} gRPC, Domain-Driven Design (DDD), Microservices, API Gateway
-    \item \textbf{Hạ tầng (Infrastructure):} On-Prem IDC, Proxmox VE, Kubernetes (RKE2/k8s/k3s), Telecom Infrastructure
-    \item \textbf{Cơ sở dữ liệu:} MySQL/PostgreSQL (Replication, Master-Slave), MongoDB, Redis, DuckDB
-    \item \textbf{Bảo mật:} Cloudflare ZeroTrust, Secure Tunnels, DrayTek Firewalls, Zero-Trust Architecture, gia cố container
+    \item \textbf{Hạ tầng (Infrastructure):} On-Prem IDC, Proxmox VE, Kubernetes (RKE2/k8s/k3s), Telecom Infrastructure, llama-swap, vLLM
+    \item \textbf{Cơ sở dữ liệu:} MySQL/PostgreSQL (Replication, Master-Slave), Patroni, HAProxy, PgBouncer, PgDog, MongoDB, Redis
+    \item \textbf{Bảo mật:} Cloudflare ZeroTrust, Secure Tunnels, Zero-Trust Architecture, gia cố container
     \item \textbf{Mạng (Networking):} VLAN, Load Balancing, Network Segmentation, VPN (Tailscale/WireGuard)
-    \item \textbf{DevOps:} Docker, Ansible, Jenkins, GitLab CI, GitHub Actions, Drone CI, Nginx, CI/CD Pipelines
+    \item \textbf{DevOps:} Docker, Ansible, Jenkins, GitLab CI, GitHub Actions, Nginx, CI/CD Pipelines, ECK, Elasticsearch/Kibana, Logstash, Filebeat
     \item \textbf{Web:} Next.js, React.js, SpringBoot, Tauri, Electron
 \end{highlights}
 \end{onecolentry}
 
-\section{Thành tựu}
+\section{Công bố \& Thành tựu}
 \begin{onecolentry}
     \begin{highlights}
-        \item Giải pháp Tốt nhất (Best Solution Award) - ActsOne (2024)
-        \item Nhân viên Xuất sắc (Outstanding Employee) - Kays.vn (2023)
-        \item Thực tập sinh Triển vọng (Most Promising Intern Award) - IVS Technology Solutions (2022)
-        \item Học bổng Khuyến khích Học tập (Academic Excellence Scholarship) - HCMUT (2019, 2022)
-        \item Giải thưởng Dự án Sinh viên - HCMUT (2022)
+        \item H.-T. Pham, A. Truong, ``How Optimistic Is Your Intrusion-Detection Benchmark? Leakage-Resistant Evaluation and Measured Serving Cost,'' \textit{SOICT 2026} --- được nhận báo cáo oral, sẽ in trong kỷ yếu Springer CCIS
+        \item Giải pháp Tốt nhất (Best Solution Award) - ActsOne (2024); Nhân viên Xuất sắc (Outstanding Employee) - Kays.vn (2023)
     \end{highlights}
 \end{onecolentry}
